@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wells Fargo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header class="header-container">
+        <h2 class="logo">
+            <a href="/">
+                <img src="https://www17.wellsfargomedia.com/assets/images/rwd/wf_logo_220x23.png" alt="Wells Fargo" width="220" height="23">
+            </a>
+        </h2>
+        <nav>
+            <a href="/">ATMs/Locations</a>
+            <a href="/about">Help</a>
+            <a href="/contact">Español</a>
+            <div class="search-wrap">
+                <button class="search-btn" type="button" aria-label="Search" aria-expanded="false" aria-controls="search-field">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+                    </svg>
+                </button>
+                <input type="search" id="search-field" class="search-field" placeholder="Search" aria-label="Search" hidden>
+            </div>
+            <button class="signin-btn" type="button">Sign On</button>
+        </nav>
+    </header>
+
+    <nav class="sub-nav" aria-label="Products and services">
+        <div class="sub-nav-row">
+            <a href="#" aria-current="page">Personal</a>
+            <a href="#">Investing &amp; Wealth Management</a>
+            <a href="#">Business Banking</a>
+            <a href="#">Commercial Banking</a>
+            <a href="#">Corporate &amp; Investment Banking</a>
+            <a href="#">About Wells Fargo</a>
+        </div>
+        <div class="sub-nav-row">
+            <a href="#">Checking</a>
+            <a href="#">Savings &amp; CDs</a>
+            <a href="#">Credit Cards</a>
+            <a href="#">Home Loans</a>
+            <a href="#">Personal Loans</a>
+            <a href="#">Auto Loans</a>
+            <a href="#">Premier</a>
+            <a href="#">Financial Guidance</a>
+        </div>
+    </nav>
+
+
+    <section class="hero">
+        <div class="signon-box">
+            <h3>Good afternoon</h3>
+            <p class="signon-sub">Sign on to manage your accounts.</p>
+
+            <form class="signon-form">
+                <label for="username" class="visually-hidden">Username</label>
+                <input type="text" id="username" name="username" placeholder="Username" autocomplete="username">
+
+                <label for="password" class="visually-hidden">Password</label>
+                <div class="password-field">
+                    <input type="password" id="password" name="password" placeholder="Password" autocomplete="current-password">
+                    <button type="button" class="show-btn" aria-label="Show password">Show</button>
+                </div>
+
+                <label class="checkbox">
+                    <input type="checkbox" name="save-username">
+                    <span>Save username</span>
+                </label>
+
+                <div class="signon-actions">
+                    <button type="submit" class="hero-signon">Sign On</button>
+                    <a href="#" class="enroll-link">Enroll</a>
+                </div>
+
+                <div class="signon-links">
+                    <a href="#" class="passkey-link">Sign on with a passkey</a>
+                    <a href="#" class="forgot-link">Forgot username or password?</a>
+                    <a href="#" class="security-link">Security Center</a>
+                </div>
+            </form>
+        </div>
+
+        <div class="promo">
+            <h2 class="promo-title">$325 checking<br>bonus on us</h2>
+            <p class="promo-text">New customers open an eligible checking account with qualifying direct deposits</p>
+            <a href="#" class="promo-link">Get started &raquo;</a>
+        </div>
+
+        <div class="enjoy-bonus" role="img" aria-label="Enjoy $325">
+            <span class="line"></span>
+            <span class="enjoy">Enjoy</span>
+            <span class="amount"><span class="dollar">$</span>325</span>
+            <span class="line"></span>
+        </div>
+    </section>
+
+    <section class="offers-section">
+        <div class="offers-grid">
+            <article class="offer-card">
+                <img class="offer-icon" src="https://www17.wellsfargomedia.com/mkt-cloud/marketing/digital-containers/images/64x64/wfi000_ic_b_graduation-hat_color-gradient_64x64.png" alt="Graduation hat">
+                <h2>New customer? Say hello to a $125 bonus</h2>
+                <p>Open a Clear Access Banking account, great for students &amp; more, complete offer requirements</p>
+                <a href="#">See offer details</a>
+            </article>
+
+            <article class="offer-card">
+                <img class="offer-icon" src="https://www17.wellsfargomedia.com/mkt-cloud/marketing/digital-containers/images/64x64/wfi000_ic_b-wf_icon_ui_card_gradient_64x64.png" alt="Credit card">
+                <h2>Enjoy 0% intro APR for 21 months</h2>
+                <p>from account opening on purchases and qualifying balance transfers. Terms apply.</p>
+                <a href="#">Learn more</a>
+            </article>
+
+            <article class="offer-card">
+                <img class="offer-icon" src="https://www17.wellsfargomedia.com/mkt-cloud/marketing/digital-containers/images/64x64/wfi000_ic_b-wf_icon_ui_card_gradient_64x64.png" alt="Credit card">
+                <h2>Find a credit card</h2>
+                <p>Low intro rate, cash back, rewards and more</p>
+                <a href="#">Learn more</a>
+            </article>
+
+            <article class="offer-card rates-card">
+                <h2>Interest rates today</h2>
+                <img class="rates-image" src="https://www.wellsfargo.com/assets/images/rwd/first_time_experience-account_summary.png" alt="Account summary illustration">
+                <a href="#">Check rates</a>
+            </article>
+        </div>
+    </section>
+
+    <main class="homepage-content">
+        <section class="onekey-section">
+            <h2>Earn $250 in OneKeyCash&reg;</h2>
+            <p>Use travel rewards on Expedia&reg;, Hotels.com&reg;, and Vrbo&reg;. Terms apply.</p>
+            <a href="#">Learn more</a>
+        </section>
+
+        <section class="guidance-section">
+            <h2>Financial guidance and support</h2>
+            <div class="guidance-grid">
+                <article class="guidance-card">
+                    <img src="https://www17.wellsfargomedia.com/mkt-cloud/marketing/digital-containers/images/616x353/wfi_ph_g_1614430716-savings_hpsp_616x353.jpg" alt="Savings lifestyle">
+                    <h3>Savings you can count on</h3>
+                    <p>Discover how smart saving moves you closer to your goals</p>
+                    <a href="#">Grow your savings</a>
+                </article>
+                <article class="guidance-card">
+                    <img src="https://www17.wellsfargomedia.com/mkt-cloud/marketing/digital-containers/images/616x353/8329317-fsa-lockup_616x353.jpg" alt="Fraud and scam alert">
+                    <h3>Think it&rsquo;s your bank? Look again.</h3>
+                    <p>Learn what to do if a scammer calls</p>
+                    <a href="#">Get 5 tips</a>
+                </article>
+                <article class="guidance-card">
+                    <img src="https://www17.wellsfargomedia.com/mkt-cloud/marketing/digital-containers/images/616x353/wfi_ph_g_1421526094-borrowing_hpsp_616x353.jpg" alt="Borrowing lifestyle">
+                    <h3>Borrowing built around you</h3>
+                    <p>Discover borrowing designed for every step of your journey</p>
+                    <a href="#">Explore borrowing</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="fargo-section">
+            <div class="fargo-content">
+                <h2>Need help? Ask Fargo&reg;</h2>
+                <p>Fargo gives you valuable insights like a summary of your spending by category, retailer and across accounts. Find it only in the Wells Fargo Mobile&reg; app.</p>
+                <div class="app-badges">
+                    <a href="#"><img src="https://www17.wellsfargomedia.com/assets/images/rwd/App_Store_Badge.png" alt="App Store"></a>
+                    <a href="#"><img src="https://www17.wellsfargomedia.com/assets/images/rwd/GooglePlay_Badge.png" alt="Google Play"></a>
+                </div>
+                <small>*Screen image is simulated</small>
+            </div>
+            <div class="fargo-image">
+                <img src="https://www17.wellsfargomedia.com/assets/images/rwd/Fargo-Spending-Insights-Wells-Fargo-Mobile-App-2025.png" alt="Fargo spending insights">
+            </div>
+        </section>
+
+        <section class="community-section">
+            <h2>Serving our customers and communities</h2>
+            <p class="community-intro">It doesn't happen with one transaction, in one day on the job, or in one quarter. It's earned relationship by relationship.</p>
+            <div class="community-grid">
+                <article class="community-card">
+                    <img src="https://www17.wellsfargomedia.com/assets/images/rwd/volunteers_cars_616x353.jpg" alt="Community volunteers">
+                    <h3>Who we are</h3>
+                    <p>Wells Fargo helps strengthen communities through inclusion, economic empowerment, and sustainability.</p>
+                    <a href="#">About Wells Fargo</a>
+                </article>
+                <article class="community-card">
+                    <img src="https://www17.wellsfargomedia.com/assets/images/rwd/women-in-greenhouse_616x353.png" alt="Community greenhouse">
+                    <h3>Why we're committed to communities</h3>
+                    <p>We don't just serve our communities&mdash;we are our communities. We're committed to helping customers and neighborhoods across the country thrive.</p>
+                    <a href="#">Wells Fargo Stories</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="help-section">
+            <h2>How can we help?</h2>
+            <div class="help-links">
+                <a href="#">Find a location</a>
+                <a href="#">Make an appointment</a>
+                <a href="#">Quick help</a>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <nav class="footer-links">
+                <a href="#">Privacy, Cookies, Security &amp; Legal</a>
+                <a href="#">Do Not Sell or Share My Personal Information</a>
+                <a href="#">Notice of Data Collection</a>
+                <a href="#">General Terms of Use</a>
+                <a href="#">Online Access Agreement</a>
+                <a href="#">Report Fraud</a>
+                <a href="#">About Wells Fargo</a>
+                <a href="#">Careers</a>
+                <a href="#">Inclusion and Accessibility</a>
+                <a href="#">Sitemap</a>
+            </nav>
+
+            <div class="disclosures">
+                <h4>Investment and Insurance Products are:</h4>
+                <ul>
+                    <li>Not Insured by the FDIC or Any Federal Government Agency</li>
+                    <li>Not a Deposit or Other Obligation of, or Guaranteed by, the Bank or Any Bank Affiliate</li>
+                    <li>Subject to Investment Risks, Including Possible Loss of the Principal Amount Invested</li>
+                </ul>
+                <p>Investment products and services are offered through Wells Fargo Advisors. Wells Fargo Advisors is a trade name used by Wells Fargo Clearing Services, LLC and Wells Fargo Advisors Financial Network, LLC.</p>
+                <p>Deposit products offered by Wells Fargo Bank, N.A. Member FDIC.</p>
+                <p>Equal Housing Lender.</p>
+            </div>
+
+            <div class="copyright">
+                &copy; 1999 - 2026 Wells Fargo. NMLSR ID 399801 &middot; This is a design mock-up, not an official Wells Fargo site.
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        // Clicking a sub nav link makes it the selected one in its row
+        document.querySelectorAll('.sub-nav-row').forEach(function (row) {
+            row.addEventListener('click', function (event) {
+                var link = event.target.closest('a');
+                if (!link) return;
+                event.preventDefault();
+                row.querySelectorAll('a').forEach(function (a) {
+                    a.removeAttribute('aria-current');
+                });
+                link.setAttribute('aria-current', 'page');
+            });
+        });
+
+        // Show / hide the password
+        (function () {
+            var toggle = document.querySelector('.show-btn');
+            var field = document.getElementById('password');
+            if (!toggle || !field) return;
+            toggle.addEventListener('click', function () {
+                var showing = field.type === 'text';
+                field.type = showing ? 'password' : 'text';
+                toggle.textContent = showing ? 'Show' : 'Hide';
+                toggle.setAttribute('aria-label', (showing ? 'Show' : 'Hide') + ' password');
+            });
+        })();
+
+        // Open / close the header search box
+        (function () {
+            var btn = document.querySelector('.search-btn');
+            var field = document.getElementById('search-field');
+            if (!btn || !field) return;
+            btn.addEventListener('click', function () {
+                var open = !field.hidden;
+                field.hidden = open;
+                btn.setAttribute('aria-expanded', String(!open));
+                if (!open) field.focus();
+            });
+        })();
+
+        // Sign On navigates to the mock account page (no credentials are sent)
+        (function () {
+            var form = document.querySelector('.signon-form');
+            if (!form) return;
+            form.addEventListener('submit', function (event) {
+                event.preventDefault();
+                window.location.href = 'accounts.html';
+            });
+        })();
+    </script>
+</body>
+</html>
